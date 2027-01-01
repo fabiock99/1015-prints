@@ -28,9 +28,9 @@ The app is not notarized by Apple, so macOS stops it once:
 
 When the app asks to find devices on your local network, allow it. It needs that to ask the printer for its status.
 
-## The print preview
+## The color profile
 
-The preview of the printed colors uses the free CP1500 profile by farbenwerk. It is not part of this app and may not be passed on with it. [Download it from farbenwerk](https://www.farbenwerk.com/en/blogs/news/canon-selphy-cp1500-icc-profile) and choose the file once in the Color tab. Everything else works without it.
+The print preview, the warning about unprintable colors and two of the three print profiles use the free CP1500 profile by farbenwerk. It is not part of this app and may not be passed on with it. [Download it from farbenwerk](https://www.farbenwerk.com/en/blogs/news/canon-selphy-cp1500-icc-profile) and choose the file once in the Color tab. Everything else works without it, fine-tuning too.
 
 ## Building it yourself
 
