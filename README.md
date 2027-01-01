@@ -22,9 +22,9 @@ Your photos stay on your Mac. The app talks to the printer in your own network, 
 
 The app is not notarized by Apple, so macOS stops it once:
 
-1. Move **1015 Prints** to your Applications folder and open it. macOS says that it cannot check the app. Click **Done**.
+1. Move **1015 Prints** to your Applications folder and open it. macOS says that it cannot check the app. Click **Done**, not **Move to Trash**.
 2. Open **System Settings → Privacy & Security** and scroll down to **Security**.
-3. Click **Open Anyway** and confirm with your password.
+3. Click **Open Anyway**. Your Mac asks once more: click **Open Anyway** again, not **Move to Trash**, and enter your password.
 
 When the app asks to find devices on your local network, allow it. It needs that to ask the printer for its status.
 
