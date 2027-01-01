@@ -1,0 +1,12 @@
+.DS_Store
+Referenz/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.icc
+Testdrucke/
+Test Prints/
+
+.build/
+.swiftpm/
